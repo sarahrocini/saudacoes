@@ -1,0 +1,14 @@
+body {
+    background-color: lavender;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(30, 30, 153);
+    padding: 30px;
+}
+
+h1 {
+    color:rgb(20, 20, 136);
+}
+
+h2 {
+    color:rgb(183, 106, 174)
+}
